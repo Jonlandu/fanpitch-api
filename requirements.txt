@@ -12,7 +12,7 @@ django-celery-beat==2.7.0
 python-dotenv==1.0.1
 boto3==1.35.0
 botocore==1.35.0
-requests==2.32.3
+requests==2.34.2
 Pillow==10.4.0
 gunicorn==21.2.0
 uvicorn==0.30.6
