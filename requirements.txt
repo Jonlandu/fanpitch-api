@@ -15,6 +15,6 @@ botocore==1.35.0
 requests==2.32.3
 Pillow==10.4.0
 gunicorn==21.2.0
-uvicorn==0.30.6
+uvicorn==0.51.0
 django-filter==24.3
 drf-spectacular==0.27.2
